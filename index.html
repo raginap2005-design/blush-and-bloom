@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Her Website</title>
+    <style>
+      .logo{
+        width: 120px;
+        height: auto;
+      }
+      .brand-name{
+        font-size: 22px;
+        font-weight: bold;
+        color: #e75480;
+        font-family: 'Playfair Display',serif;
+        font-style: italic;
+      }
+      .navbar{
+        z-index: 1050;
+        position: fixed;
+        top: 0;
+        width: 100%;
+      }
+      .nav-link{
+        color: #333;
+        font-weight: 500;
+        transition: 0.3s;
+        margin-right: 15px;
+      }
+      .nav-link:hover{
+        color: #f4a6b8;
+        transition: 0.3s;
+        border-bottom: 2px solid #e75480;
+      }
+      .nav-link:focus,
+      .nav-link.active{
+        color: #e75480;
+      }
+      .dropdown-item:hover{
+        background-color: #f8c8dc;
+      }
+      .btn-dark{
+        background-color: #e75480;
+        border-radius: 20px;
+        padding: 6px 15px;
+      }
+      .btn-dark:hover{
+        background-color: #d9436a;
+      }
+      .btn-outline-dark{
+        border-color: #e75480;
+        color: #e75480;
+        border-radius: 20px;
+      }
+      .btn-outline-dark:hover{
+        background-color: #f8c8dc;
+        color: #000;
+      }
+      /* HOME SECTION */
+#home {
+  height: 90vh;
+  background: url('home.jpg.jpeg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #333;
+}
+
+/* CONTENT */
+#home-content {
+  background-color: rgba(255, 255, 255, 0.6); /* soft overlay */
+  padding: 40px;
+  border-radius: 10px;
+}
+
+/* TEXT */
+#home h1 {
+  font-size: 45px;
+  font-weight: 500;
+}
+
+.welcome {
+  letter-spacing: 3px;
+  margin: 10px 0;
+}
+
+.brand {
+  font-size: 55px;
+  color: #e75480;
+  font-style: italic;
+  font-family: 'Playfair Display', serif;
+}
+
+.tagline {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 5px;display: inline-block;
+}
+
+/* PINK BUTTON */
+.shop-btn {
+  background-color: #e75480;
+  color: white;
+}
+
+/* OUTLINE BUTTON */
+.collection-btn {
+  border: 2px solid #e75480;
+  color: #e75480;
+}
+
+/* HOVER EFFECT */
+.shop-btn:hover {
+  background-color: #d9436b;
+}
+
+.collection-btn:hover {
+  background-color: #e75480;
+  color: white;
+}
+.collections {
+  text-align: center;
+  padding: 40px;
+}
+
+.collection-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #ffe4e9;
+  padding: 30px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.new-arrivals {
+  padding: 50px;
+  text-align: center;
+}
+
+.new-arrivals h2 {
+  font-size: 30px;
+  color: #e91e63;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+}
+
+.product-card p {
+  color: #e91e63;
+  font-weight: bold;
+}
+
+.product-card button {
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background: #c2185b;
+}
+.about {
+  padding: 60px 20px;
+  background: #fff0f5;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  color: #e75480;
+  margin-bottom: 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.about-image img {
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+#contact {
+  padding: 60px 20px;
+  background: #fff0f5; 
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 40px;
+  color: #d63384;
+}
+
+.contact-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: auto;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-image img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+.contact-details {
+  max-width: 450px;
+}
+
+.contact-details h3 {
+  margin-top: 20px;
+  color: #c2185b;
+}
+
+.contact-details p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 15px;
+}
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-image img {
+    width: 250px;
+  }
+}
+
+    </style>
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <nav class="navbar navbar-expand-lg" style="background-color: #fdeef4;">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="logo.png.jpeg" class="logo me-2">
+      <span class="brand-name">Blush & Bloom</span>
+    </a>
+    <!-- MENU (RIGHT SIDE) -->
+    <div class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav w-100 ms-5">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about-us">About Us</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+        
+        
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Collection
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="casual.html">Casual Wear</a></li>
+            <li><a class="dropdown-item" href="party.html">Party Wear</a></li>
+            <li><a class="dropdown-item" href="traditional.html">Traditional</a></li>
+          </ul>
+        </li>
+
+      
+      
+        <li class="nav-item ms-auto">
+          <a class="btn btn-outline-dark me-2" href="login.html">Login</a>
+        </li>
+
+        <li class="nav-item">
+           <a class="btn btn-outline-dark me-2" href="signup.html">Sign Up</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section id="home">
+
+  <div class="home-content">
+    <h1>Elevate Your Style</h1>
+
+    <p class="welcome">WELCOME TO</p>
+
+    <h2 class="brand">Blush & Bloom</h2>
+
+    <p class="tagline">Chic. Elegant. Beautiful.</p>
+
+    <div class="buttons">
+      <a href="#" class="btn shop-btn">Shop Now</a>
+      <a href="#" class="btn collection-btn">View Collection</a>
+    </div>
+  </div>
+
+</section>
+<section class="collections">
+  <h2>Our Collections</h2>
+
+  <div class="collection-box">
+    <div class="card">Casual Wear</div>
+    <div class="card">Party Wear</div>
+    <div class="card">Traditional Wear</div>
+  </div>
+</section>
+<section class="new-arrivals">
+  <h2>New Arrivals</h2>
+
+  <div class="products">
+
+    <div class="product-card">
+      <img src="image1.jpg"  alt="Dress 1">
+      <button onclick="addToCart('Rose Pink Floral Printed Dress', 999 ,'image1.jpg')" class="mt-3">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="image2.jpg" alt="Dress 2">
+      <button onclick="addToCart('Pink Colour Party Wear Gown', 5200, 'image2.jpg')" class="mt-3">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="image3.jpg" alt="Dress 3">
+      <button onclick="addToCart('Pink Kanchipuram Silk Saree', 7000, 'image3.jpg')" class="mt-3">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+<section class="about-us" id="about-us">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        Welcome to <strong>Blush & Bloom</strong> – your chic and elegant boutique for women.  
+        We specialize in stylish casual, party, and traditional wear.  
+        Our mission is to bring beauty, comfort, and confidence together in every outfit.
+      </p>
+      <p>
+        Visit us to explore our collections and find your perfect style!
+      </p>
+    </div>
+    <div class="about-image">
+      <img src="blushndbloom.png.jpeg" alt="Blush & Bloom Boutique">
+    </div>
+  </div>
+</section>
+<section class="mt-5" id="contact">
+  <h2 class="contact-title">Contact</h2>
+
+  <div class="contact-container">
+
+    <!-- Left Side Image -->
+    <div class="contact-image">
+      <img src="contact1.jpeg" alt="Boutique Contact">
+    </div>
+
+    <!-- Right Side Details -->
+    <div class="contact-details">
+      <h3>Get in Touch for Enquiries</h3>
+      <p>📧 blushandbloom@gmail.com</p>
+      <p>📞 +91 9668736233</p>
+
+      <h3>Customer Support Time</h3>
+      <p>🕒 Monday to Saturday</p>
+      <p>10:00 AM - 7:00 PM</p>
+
+      <h3>Address</h3>
+      <p>📍 <i>Blush & Bloom</i> Boutique</p>
+      <p>Mannarkkad, Kerala, India</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+  
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold">Blush & Bloom</h4>
+<p>
+At Blush & Bloom, we believe fashion is more than just clothing — it’s a reflection of your personality and confidence. Our collections are thoughtfully crafted to bring you graceful styles with a modern touch, helping you feel beautiful, confident, and truly yourself every day.
+</p>
+</div>
+
+      
+      <div class="col-md-2 mb-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="collection.html" class="text-light text-decoration-none">Collection</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+     
+      <div class="col-md-3 mb-4">
+        <h5>Customer Care</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Returns</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Shipping</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-3 mb-4">
+        <h5>Contact Info</h5>
+        <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light"><i class="bi bi-whatsapp"></i></a>
+        <p class="mt-3">📍 Mannarkkad, Kerala, India</p>
+        <p>📧 support@blush&bloom.com</p>
+        <p>📞 +91 9668736233</p>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+
+    <div class="text-center">
+      <p class="mb-0" style="background-color: #c2185b;">© 2026 Blush & Bloom. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function addToCart(name, price, image) {
+  cart.push({ name, price, image });
+  localStorage.setItem("cart", JSON.stringify(cart));
+  updateCartCount();
+  alert(name + " added to cart!");
+}
+
+function updateCartCount() {
+  document.getElementById("cart-count").innerText = cart.length;
+}
+
+updateCartCount();
+</script>
+</body>
+</html>

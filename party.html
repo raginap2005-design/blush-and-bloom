@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Casual Wear</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .logo{
+        width: 120px;
+        height: auto;
+      }
+      .brand-name{
+        font-size: 22px;
+        font-weight: bold;
+        color: #e75480;
+        font-family: 'Playfair Display',serif;
+        font-style: italic;
+      }
+      .navbar{
+        z-index: 1050;
+        position: fixed;
+        top: 0;
+        width: 100%;
+      }
+      .nav-link{
+        color: #333;
+        font-weight: 500;
+        transition: 0.3s;
+        margin-right: 15px;
+      }
+      .nav-link:hover{
+        color: #f4a6b8;
+        transition: 0.3s;
+        border-bottom: 2px solid #e75480;
+      }
+      .nav-link:focus,
+      .nav-link.active{
+        color: #e75480;
+      }
+      .dropdown-item:hover{
+        background-color: #f8c8dc;
+      }
+      .btn-dark{
+        background-color: #e75480;
+        border-radius: 20px;
+        padding: 6px 15px;
+      }
+      .btn-dark:hover{
+        background-color: #d9436a;
+      }
+      .btn-outline-dark{
+        border-color: #e75480;
+        color: #e75480;
+        border-radius: 20px;
+      }
+      .btn-outline-dark:hover{
+        background-color: #f8c8dc;
+        color: #000;
+      }
+        .card-img-top{
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+      }
+      .card{
+        height: 100%;
+        margin-bottom: 20px;
+      }
+  </style>
+
+</head>
+
+<body>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <nav class="navbar navbar-expand-lg" style="background-color: #fdeef4;">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="logo.png.jpeg" class="logo me-2">
+      <span class="brand-name">Blush & Bloom</span>
+    </a>
+    <!-- MENU (RIGHT SIDE) -->
+    <div class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav w-100 ms-5">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about-us">About Us</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+        
+        
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Collection
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="casual.html">Casual Wear</a></li>
+            <li><a class="dropdown-item" href="party.html">Party Wear</a></li>
+            <li><a class="dropdown-item" href="traditional.html">Traditional</a></li>
+          </ul>
+        </li>
+
+      
+      
+        <li class="nav-item ms-auto">
+          <a class="btn btn-outline-dark me-2" href="login.html">Login</a>
+        </li>
+
+        <li class="nav-item">
+           <a class="btn btn-outline-dark me-2" href="signup.html">Sign Up</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Party Wear</h2>
+
+  <div class="row">
+
+    <div class="col-md-4 mb-4 mt-2">
+      <div class="card">
+        <img src="party/ptwr1.jpg" class="card-img-top img-fluid">
+        <div class="card-body text-center">
+          <h5>Pink Colour Party Wear Gown</h5>
+          <p>₹5200</p>
+          <button onclick="addToCart('Pink Colour Party Wear Gown', 5200, 'party/ptwr1.jpg')" class="btn btn-dark">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+   <div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwear1.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Purple Colour Party Wear Gown</h5>
+      <p>₹5200</p>
+      <button onclick="addToCart('Purple Colour Party Wear Gown', 5200, 'party/ptwear1.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwr2.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Party Wear Dress</h5>
+      <p>₹1199</p>
+      <button onclick="addToCart('Party Wear Dress', 1199, 'party/ptwr2.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwear3.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Lehenga Choli for Party Wear</h5>
+      <p>₹1500</p>
+      <button onclick="addToCart('Lehenga Choli for Party Wear', 1500, 'party/ptwear3.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwr3.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Party Wear</h5>
+      <p>₹1199</p>
+      <button onclick="addToCart('Party Wear', 1199, 'party/ptwear3.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwr4.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Party Wear</h5>
+      <p>₹2500</p>
+      <button onclick="addToCart('Party Wear', 2500, 'party/ptwr4.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwr5.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Party Wear Gown</h5>
+      <p>₹1199</p>
+      <button onclick="addToCart('Party Wear Gown', 700, 'party/ptwr5.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwr6.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Blue Colour Party Wear Lehenga</h5>
+      <p>₹1199</p>
+      <button onclick="addToCart('Blue Colour Party Wear Lehenga', 1199, 'party/ptwr6.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4 mt-2">
+  <div class="card">
+    <img src="party/ptwr7.jpg" class="card-img-top img-fluid">
+    <div class="card-body text-center">
+      <h5>Party Wear with Dupatta</h5>
+      <p>₹1199</p>
+      <button onclick="addToCart('Party Wear with Dupatta', 1199, 'party/ptwr7.jpg')" class="btn btn-dark">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+<!-- FOOTER START -->
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+    
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold">Blush & Bloom</h4>
+<p>
+At Blush & Bloom, we believe fashion is more than just clothing — it’s a reflection of your personality and confidence. Our collections are thoughtfully crafted to bring you graceful styles with a modern touch, helping you feel beautiful, confident, and truly yourself every day.
+</p>
+ </div>
+
+     
+      <div class="col-md-2 mb-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="collection.html" class="text-light text-decoration-none">Collection</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+    
+      <div class="col-md-3 mb-4">
+        <h5>Customer Care</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Returns</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Shipping</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-3 mb-4">
+        <h5>Contact Info</h5>
+        <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light"><i class="bi bi-whatsapp"></i></a>
+        <p class="mt-3">📍 Mannarkkad, Kerala, India</p>
+        <p>📧 support@blush&bloom.com</p>
+        <p>📞 +91 9668736233</p>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+
+    <div class="text-center">
+      <p class="mb-0" style="background-color: #c2185b;">© 2026 Blush & Bloom. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function addToCart(name, price, image) {
+  cart.push({ name, price, image });
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert(name +"has been added to your cart!");
+  updateCartCount();
+  
+}
+
+function updateCartCount() {
+  document.getElementById("cart-count").innerText = cart.length;
+}
+
+updateCartCount();
+</script>
+</body>
+</html>

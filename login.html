@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Popup</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <style>
+
+
+    .login-box {
+      width: 400px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    .error {
+      color: red;
+      font-size: 14px;
+    }
+
+    .btn-custom {
+      border: 1px solid #ff4d88;
+      color: #ff4d88;
+    }
+
+    .btn-custom:hover {
+      background: #ff4d88;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="login-box">
+  <h4 class="text-danger mb-3">Login</h4>
+
+  <!-- Username -->
+  <label>Username</label>
+  <input type="text" id="username" class="form-control mb-1">
+  <div id="userError" class="error"></div>
+
+  <!-- Password -->
+  <label class="mt-3">Password</label>
+  <input type="password" id="password" class="form-control mb-1">
+  <div id="passError" class="error"></div>
+
+  <!-- Button -->
+  <a href="index.html"><button onclick="login()" class="btn btn-custom mt-3">Login</button></a>
+  <p class="mt-3">Don't have an account? <a href="signup.html">Sign up</a></p>
+</div>
+
+<script>
+function login() {
+  let username = document.getElementById("username").value;
+  let password = document.getElementById("password").value;
+
+  let userError = document.getElementById("userError");
+  let passError = document.getElementById("passError");
+
+  userError.innerText = "";
+  passError.innerText = "";
+
+  // Username validation
+  if (username.length < 6) {
+    userError.innerText = "Username must be at least 6 characters";
+  }
+
+  // Password validation
+  let pattern = /^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&]).{6,}$/;
+
+  if (!pattern.test(password)) {
+    passError.innerText = "Enter a strong password";
+  }
+
+  // If both valid
+  if (username.length >= 6 && pattern.test(password)) {
+    alert("Login Successful 💖");
+  }
+}
+</script>
+
+</body>
+</html>
